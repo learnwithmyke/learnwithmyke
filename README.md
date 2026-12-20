@@ -95,12 +95,6 @@ I'm interested in connecting with people who work in:
 I'm always open to learning, sharing ideas, and collaborating on useful projects.
 
 ## 📬 Connect With Me
-
-- 🌍 Website: [LearnWithMyKe](https://www.learnwithmyke.com/)
-- 🌍 Website: [Myke Educate](https://www.mykeeducate.com/)
-- ▶️ YouTube: [@mykeeducate](https://www.youtube.com/@mykeeducate)
-- 💻 Git
-
 [![YouTube](https://img.shields.io/badge/YouTube-MykeEducate-red?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@MykeEducate)
 [![Facebook](https://img.shields.io/badge/Facebook-MykeEducate-blue?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/MykeEducate/)
 [![X](https://img.shields.io/badge/X-MykeEducate-black?style=for-the-badge&logo=x&logoColor=white)](https://x.com/MykeEducate/)
